@@ -1,18 +1,11 @@
-# Maze
+MAZE by hellisdevilXCR216
 
-一个用 JavaScript 写的迷宫游戏，音效由 WebAudio 实时合成，不用外部音频文件。
+Builted with Javascript and Three.JS.Audio supported by your inner webaudio.No extra mp3 needed.
 
-## 怎么跑
+You can execute it in both PC and PE.
 
-直接用浏览器打开游戏文件，没有依赖，不用安装。
+Thanks to deepseekflash，it helps a lot
 
-## 想让人帮我看的地方
+Have fun！
 
-- 代码结构：逻辑基本挤在一个文件里，是不是该拆开
-- 手感：移动速度、转向、难度合不合适
-- 明显的 bug
 
-## 已知问题
-
-- 手机上没法玩，只能键盘
-- 音效有时会叠在一起
